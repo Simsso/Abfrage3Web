@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "demo-abfrage3",
+    "production": "abfrage3"
+  }
+}

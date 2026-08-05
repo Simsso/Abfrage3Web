@@ -1,0 +1,13 @@
+rules_version = '2';
+
+// All reads/writes go through the Cloud Run backend using the Firebase Admin
+// SDK, which is not subject to security rules. Direct client access to
+// Firestore is intentionally disabled so authorization logic lives in one
+// place (server/src) instead of being duplicated here.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

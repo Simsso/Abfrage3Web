@@ -1,0 +1,37 @@
+node_modules
+**/node_modules
+dist
+**/dist
+web-dist
+.git
+*.log
+firebase-debug.log
+firestore-debug.log
+.firebase
+scripts/fixtures
+
+# Legacy PHP app (still in the repo for reference until cutover, not needed
+# for the new Docker image). Listed explicitly (no wildcards) so this can't
+# accidentally match anything under web/, server/, or scripts/.
+/basic.inc.php
+/database.class.php
+/error.php
+/home.inc.php
+/index.php
+/login.inc.php
+/logo.inc.php
+/mail.class.php
+/server.php
+/validation.class.php
+/database.js
+/extensions.js
+/messagebox.js
+/scripts.js
+/single-page-application.js
+/img/
+/vendor/
+/css/
+/html-include/
+/lang/
+/database/
+/home/
