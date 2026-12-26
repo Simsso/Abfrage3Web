@@ -462,3 +462,22 @@ tr:hover .table-icon:hover {
     transform: scale(1);
   }
 }
+
+/* cookie banner (https://timodenk.com/cookies.js): a white box like .box,
+   OK styled as the gold site button, No as a plain one */
+#cookie-banner {
+  --ck-bg: #fff;
+  --ck-fg: var(--text);
+  --ck-border: 1px solid #ddd;
+  --ck-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --ck-button-border: 1px solid #bbb;
+  --ck-button-bg: linear-gradient(#fff, #f1f1f1);
+  --ck-button-fg: black;
+}
+#cookie-banner button {
+  font-weight: bold;
+}
+#cookie-banner [data-ck="yes"] {
+  --ck-button-border: 1px solid var(--gold-border);
+  --ck-button-bg: linear-gradient(var(--gold-top), var(--gold-bottom));
+}
