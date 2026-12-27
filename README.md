@@ -21,5 +21,10 @@ Runs the Firebase emulators (Firestore + Auth), the backend, and the frontend to
 ## Deployment
 
 ```
-gcloud run deploy abfrage3 --source . --project=abfrage3 --region=us-central1
+gcloud run deploy abfrage3 --source . --project=abfrage3 --region=us-central1 \
+  --service-account=abfrage3-sa@abfrage3.iam.gserviceaccount.com
 ```
+
+The service runs as `abfrage3-sa`, which only has `roles/datastore.user` (default database),
+`roles/logging.logWriter`, and Token Creator on itself (for `createCustomToken`). Builds run as
+the default compute service account, which only has `roles/run.builder`.
